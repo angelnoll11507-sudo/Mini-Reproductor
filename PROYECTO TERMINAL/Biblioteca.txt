@@ -1,0 +1,10 @@
+35|dias despues|jose|Disponible
+27|la noche de ayer|pedro|Agotado
+98|la luna y el mar|loook|Disponible
+54|la odisea|homero|Prestado
+234|amores perdidos|look|Disponible
+45|cosas invisibles |mark|Agotado
+259|el cielo azulado|pepe|Disponible
+211|la vegetariana |jahn|Prestado
+78|mil novecientos|richart|Disponible
+86|playground|frederick|Agotado
